@@ -1,0 +1,27 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# Java
+target/
+*.class
+
+# React
+node_modules/
+dist/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Uploaded files
+uploads/
+
+# Windows
+Thumbs.db
